@@ -1,0 +1,8 @@
+# Forge SPA React Vite .dockerignore.
+#
+# The Dockerfile only needs the pre-built Vite bundle at ./dist. Everything
+# else (source, node_modules, lockfiles, tooling config, .git, .github,
+# Dockerfile itself) is excluded so the build context stays small and no
+# unrelated file changes bust the buildx cache.
+*
+!dist/
